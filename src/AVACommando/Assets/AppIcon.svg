@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACommando's icon: a hand grenade lobbed in an arc (its dotted path behind it) over a wall of sandbags, with
+       a burst going off on the far side, on an olive battlefield tile. The source of AppIcon.ico, AppIcon.png and
+       AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier
+       shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8b070"/>
+      <stop offset="1" stop-color="#4a5424"/>
+    </linearGradient>
+    <radialGradient id="body" cx="0.35" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#a0c058"/>
+      <stop offset="1" stop-color="#3a5014"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- the burst beyond the wall -->
+  <path d="M196 150 L206 120 L216 146 L240 128 L228 156 L250 166 L222 172 L232 196 L206 180 L194 200 L188 174 L164 182 L178 162 L160 148 Z" fill="#ffb02a" stroke="#3a1a04" stroke-width="4" stroke-linejoin="round" clip-path="url(#tile)"/>
+  <path d="M204 150 L208 138 L214 152 L226 146 L218 160 L228 166 L214 168 L210 180 L202 168 L190 172 L198 160 L190 152 Z" fill="#fff2a0"/>
+  <!-- the arc it flew -->
+  <path d="M30 168 Q60 60 110 70" fill="none" stroke="#f4f0d0" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <!-- the sandbags -->
+  <g fill="#c8b27a" stroke="#3a2e14" stroke-width="4" stroke-linejoin="round" clip-path="url(#tile)">
+    <rect x="4" y="214" width="60" height="30" rx="14"/>
+    <rect x="62" y="214" width="60" height="30" rx="14"/>
+    <rect x="120" y="214" width="60" height="30" rx="14"/>
+    <rect x="178" y="214" width="60" height="30" rx="14"/>
+    <rect x="34" y="188" width="60" height="30" rx="14"/>
+    <rect x="92" y="188" width="60" height="30" rx="14"/>
+    <rect x="150" y="188" width="60" height="30" rx="14"/>
+  </g>
+  <!-- the grenade, tilted in flight -->
+  <g transform="rotate(28 140 96)" stroke="#141c06" stroke-width="5" stroke-linejoin="round">
+    <rect x="128" y="34" width="24" height="18" rx="3" fill="#9a9a9a"/>
+    <path d="M152 40 Q176 44 170 76" fill="none" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="140" cy="100" rx="38" ry="48" fill="url(#body)"/>
+    <path d="M104 86 H176 M102 114 H178 M126 54 V146 M154 54 V146" fill="none" stroke-width="4"/>
+  </g>
+  <circle cx="132" cy="88" r="5" fill="#d0e8a0" fill-opacity="0.8"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#c8d08a" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
